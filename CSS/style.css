@@ -1,0 +1,108 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+background-color: black;
+color:white;
+
+}
+
+.tecboard_logo{
+display: block;
+margin: 25px 0 0 35px
+
+
+}
+
+
+
+h1{
+  font-size: 50px;
+  font-family: "Unbounded", sans-serif;
+  display: flex;                
+  align-items: center;
+  justify-content: center;
+  margin-top: 60px;
+}
+
+span{
+    color:blue;
+}
+
+p {
+    font-family: 'Poppins', sans-serif;
+    font-size: 24px;
+    text-align: center;
+    margin: 24px auto 0;
+    width: 792px;
+}
+.texto_conteudo{
+color: #ffffff;
+  display: flex;                
+  align-items: center;
+   justify-content: center;
+}
+
+.imagem_cel {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;   /* ocupa até a largura disponível */
+  height: auto;      /* mantém proporção */
+  padding: 0;        /* remove o espaço interno */
+}
+
+.botao {
+    color: #ffffff;
+    font-family: "Poppins", sans-serif;
+    font-size: 24px;
+    text-decoration: none;
+    background-color: blueviolet;
+    width: 340px;
+    height: 66px;;
+    text-align: center;
+    display: block;
+    margin: 0 auto;
+    line-height: 66px;
+    border-radius: 36px;
+    justify-content: center;
+
+}
+
+
+.tituloprincipal{
+text-align: center;
+
+
+}
+
+.tecboard_logo{
+  display: block;
+border: 20px 20px 50px 50px;
+
+}
+
+.botao:hover{
+    background-color: #8233E8;
+}
+
+
+@media (max-width: 375px) {
+    .imagem_cel {
+        margin: 32px 0 0 16px;
+    }
+    .h1 {
+        font-size: 40px;
+    }
+    .p {
+        font-size: 20px;
+        width: 340px;
+    }
+    section .imagem_cel {
+        width: 340px;
+        height: 230px;
+    }
+}
